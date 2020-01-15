@@ -1,4 +1,10 @@
-Directions
+## Goal
+
+- Phase 1: scraper
+- Phase 2: data pipeline & storage
+- Phase 3: NLP analysis
+
+### Directions (rolling update)
 
 - Time series support for rating.
 - Comments support in database.
@@ -6,3 +12,12 @@ Directions
 - Data scraping on rating comments.
 - Streamlined scrapping. (If manual scrapping is fast enough, this step can be done later)
 - NLP analysis on rating comments.
+
+## Tech details
+- Consider do a re-write, or at least some sort of refactoring to optimimize the code base for better maintainability.
+- Project requirements:
+    - Must be able to run browser scraper
+    - Must be able to be automated. [Need to consider the degree of automation] [From scrape to store data in database?] [to Kafka?] [Or store in S3? Cuz data is accumulative] [Do we need a UI to handle manual work? Like company list input, from a html-base web page, or other kind of data form like csv/tsv]
+    - Must be able to run on cloud
+    - Great to use other languages than Python. Node/Javascript is great. Java might do as well.
+    - Great to take advantage of new tech, like NoSQL, MongoDB, GraphQL, Elasticsearch, etc.
