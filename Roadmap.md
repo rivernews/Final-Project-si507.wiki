@@ -13,7 +13,7 @@
 - Streamlined scrapping. (If manual scrapping is fast enough, this step can be done later)
 - NLP analysis on rating comments.
 
-## Tech details
+## Specification
 - Consider do a re-write, or at least some sort of refactoring to optimimize the code base for better maintainability.
 - Project requirements:
     - Must be able to run browser scraper
@@ -21,3 +21,18 @@
     - Must be able to run on cloud
     - Great to use other languages than Python. Node/Javascript is great. Java might do as well.
     - Great to take advantage of new tech, like NoSQL, MongoDB, GraphQL, Elasticsearch, etc.
+
+## Architecture design
+
+**Scraper**
+Selenium + (Java/NodeJS/Python?)
+
+**Database**
+SQL: SQLite/Postgres?
+NoSQL: MongoDB?
+S3
+
+**Platform**
+Java Spring?
+API?
+UI?
