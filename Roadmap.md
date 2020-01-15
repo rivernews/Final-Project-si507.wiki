@@ -25,7 +25,7 @@
 ## Architecture design
 
 **Scraper**
-Selenium + (Java/NodeJS/Python?)
+Selenium + (Java/NodeJS/Python/Go?)
 
 **Database**
 SQL: SQLite/Postgres?
@@ -33,6 +33,6 @@ NoSQL: MongoDB?
 S3
 
 **Platform**
-Java Spring?
+Java Spring/NodeJs/Go?
 API?
 UI?
