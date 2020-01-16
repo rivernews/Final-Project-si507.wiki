@@ -40,7 +40,10 @@ UI?
 ### Discussion
 
 Which language to use for the platform? Basically we have three major components: scraper, data pipeline and store, NLP. Let's see the ideal language / framework for each:
-- Scraper: Selenium-Java > Selenium-NodeJS > Selenium-Python > Selenium-Golang > Selenium-Ruby / Selenium-C#
+- Scraper: Selenium-**Java** > Selenium-NodeJS > Selenium-Python > Selenium-Golang > Selenium-Ruby / Selenium-C#
 - Data pipeline: Java/Python/Golang?/NodeJS?
 - Data store, database, S3 adapter: Java/Python/Golang/NodeJS
 - NLP: Python no doubt has largest library ecosystem. But not necessarily have to have all components using Python. You can just use Python while reading data from S3, then use NLP from there.
+- UI (web/cloud server/task management): Python(Django)/Java(Spring)/NodeJS(Express)/Golang.
+
+It'd be great if everything can be in same language, but after discussion the NLP can be decoupled from discussion. Let's just consider scraper & data part. Ideally, we can just use Java for all. However, we are concerned of memory consumption. It'd be great if Selenium can work well for golang. Why don't we try that?
